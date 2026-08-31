@@ -1,119 +1,137 @@
 <!doctype html>
+
 <html lang="en">
   <head>
-    <!-- Meta tags are for SEO (Search Engine Optimization) -->
+    <!-- Meta information about the page -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Meta tag for description -->
+
+    <!-- Page description for search engines -->
     <meta name="description" content="A page to learn the basics of HTML" />
+
     <title>HTML Lesson 1</title>
   </head>
-  <body>
-    <!-- The three children of the body -->
-    <header></header>
-    <main></main>
-    <footer></footer>
 
-    <!-- Hotkeys -->
-    <!-- Comment = ctrl + * -->
+  <body>
+    <!-- =========================================================
+         HOTKEYS
+         ========================================================= -->
+
+    <!-- Comment = Ctrl + * -->
     <!-- Save = Ctrl + S -->
     <!-- Undo = Ctrl + Z -->
     <!-- Redo = Ctrl + Shift + Z -->
-    <!-- Next line = Ctrl + Enter (even in the middle of code)  -->
-    <!-- Duplicate line = Alt + Shift + ⬇️ -->
+    <!-- Next line = Ctrl + Enter -->
+    <!-- Duplicate line = Alt + Shift + ↓ -->
 
-    <!-- Headings -->
+    <!-- =========================================================
+     HEADINGS
+     ========================================================= -->
+
     <h1>HTML Basics</h1>
-    <h2>2</h2>
-    <h3>3</h3>
-    <h4>4</h4>
-    <h5>5</h5>
-    <h6>6</h6>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
 
-    <!-- Paragraph -->
+    <!-- =========================================================
+     PARAGRAPHS
+     ========================================================= -->
+
     <p>Welcome to my page!</p>
 
-    <!-- Lorem (placeholder text) -->
+    <!-- Lorem ipsum is placeholder text -->
     <p>
       Lorem ipsum dolor, sit amet consectetur adipisicing elit. Assumenda, neque
       veritatis? Omnis eum iusto reprehenderit laborum praesentium atque
       voluptatum incidunt.
     </p>
 
-    <!-- Image -->
-    <!-- External Image - Unreliable! As they could delete the image any time -->
+    <!-- =========================================================
+     IMAGES
+     ========================================================= -->
+
+    <!--
+  External image:
+  The image is hosted somewhere else, so it could be moved
+  or deleted by the website owner.
+-->
     <img
-      width="100px"
       src="https://www.komplett.no/marketingmedia/180379/no_s26fe_komplett_launchoffer_display_850x450.jpg"
-      alt=""
+      width="100"
+      alt="Computer hardware"
     />
 
-    <!-- Internal Image - Downloaded ourselves, not going anywhere! -->
+    <!--
+  Internal image:
+  The image is stored in our own project folder.
+-->
     <img
       src="motherboard.jpg"
       alt="A gaming motherboard on a white background"
     />
 
-    <!-- Alt text is one of many tools we use to have good Accessability on our page -->
+    <!--
+  Alt text helps make our website more accessible.
+  It describes the image for people who cannot see it.
+-->
 
-    <!-- Buttons -->
+    <!-- =========================================================
+     BUTTONS
+     ========================================================= -->
+
     <button>Click me!</button>
 
-    <!-- Container Elements -->
-    <!-- All of the tags below act in exactly the same way. -->
-    <!-- Their purpose is to hold olther elements for organization -->
-    <!-- The reason we don't just use div for all of them is organization and SEO -->
-    <!-- We call this Semantic HTML. -->
+    <!-- =========================================================
+     CONTAINER ELEMENTS
+     ========================================================= -->
 
-    <header></header>
-    <main></main>
-    <footer></footer>
-    <nav></nav>
-    <section></section>
-    <aside></aside>
-    <article></article>
+    <!--
+  Container elements are used to organize other elements.
 
-    <div></div>
+  Semantic HTML means choosing a container based on its
+  purpose, rather than using <div> for everything.
 
-    <!-- Pre -->
-    <!-- prettier-ignore -->
-    <p>
-      Lorem ipsum 
-      
-      
-      dolor sit amet consectetur adipisicing elit. Libero nulla
-      veniam blanditiis eaque id vero facilis recusandae et ut commodi hic
-      accusamus cumque 
-      
-      eum error odio doloribus, nesciunt adipisci officia
-      molestias? Repellat qu
-      
+  Common semantic elements:
+  <header>   = introductory content / top of a page or section
+  <nav>      = navigation links
+  <main>     = main content of the page
+  <section>  = a section of related content
+  <article>  = independent content
+  <aside>    = related or secondary content
+  <footer>   = information at the bottom of a page or section
 
+  <div> is a general-purpose container when no semantic
+  element is appropriate.
+-->
 
+    <!-- =========================================================
+     PRE-FORMATTED TEXT
+     ========================================================= -->
 
-      
-      am libero assumenda modi maiores sit et, officiis
-      est deleniti quia exercitationem nostrum similique odit labore dolores
-      ea! Quasi voluptat         ibus praesentium in, mollitia voluptates reprehenderit,
-      a ipsa hic, officia quos quis aliq
-      
-      
-      
-      
-      uam sunt laudantium consequatur modi at
-      officiis sit. Incidunt laboriosam assumenda nobis aliquid minus aute
-      
-      
-      m iste
-      ipsum optio consectetur officia et, nisi voluptatum nesciunt sit rem sequi
-      cum accusantium a eius. Adip
-      
-      
-      isci similique ea qui deserunt unde?
-    </p>
+    <!--
+  <pre> preserves spaces and line breaks exactly as written.
+-->
 
     <pre>
-      ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⣠⣤⣤⣄⣀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+```
+
+Lorem ipsum dolor sit amet
+consectetur adipisicing elit.
+
+```
+    This text keeps
+    its spacing
+    and line breaks.
+</pre
+    >
+
+    <!-- ASCII art is another example of where <pre> can be useful. -->
+    <pre>
+  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⣠⣤⣤⣄⣀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+```
+
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠖⠊⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠙⠲⢤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⡤⠊⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⡜⠀⠀⠀⠀⠀⠀⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢢⠀⠀⠀⠀⠀⢳⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -132,54 +150,84 @@
 ⣿⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠙⠦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠈⢳⠀⠀⢀⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀
 ⣿⣿⣿⣿⣿⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠒⠦⠤⢤⣄⣀⣠⠤⢿⣶⣶⣿⣿⣿⣶⣤⡀⠀⠀⠀⠀⠀
 ⣿⣿⣿⣿⣿⣿⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡼⠁⠀⠀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣄⠀⠀⠀⠀
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣦⣤⣤⣀⣀⣀⣀⣀⣀⣀⣤⣤⣤⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀
-    </pre>
+⣿⣿⣿⣿⣿⣿⣿⣿⣿ⶦ⣤⣤⣀⣀⣀⣀⣀⣀⣀⣤⣤⣤⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀ </pre
+    >
 
-    <!-- Line-Break -->
-    <!-- Line break will make text jump to the next line -->
+    ```
+    <!-- =========================================================
+     LINE BREAKS
+     ========================================================= -->
+
+    <!--
+  <br> forces the text to move to the next line.
+  It is usually better to use CSS for spacing.
+-->
+
     <p>
       Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium
-      <br /><br />
+      <br />
       molestiae totam fugit dignissimos, recusandae accusamus error consectetur
       quia nobis rem.
     </p>
 
-    <!-- Horizontal-Rule -->
-    <!-- <hr> puts a line across the screen -->
+    <!-- =========================================================
+     HORIZONTAL RULE
+     ========================================================= -->
+
+    <!-- <hr> creates a thematic break between sections. -->
+
     <hr />
 
-    <!-- Table -->
+    <!-- =========================================================
+     TABLES
+     ========================================================= -->
 
     <table>
       <tr>
         <th>Tag</th>
         <th>Purpose</th>
       </tr>
+
       <tr>
         <td>p</td>
         <td>Paragraph</td>
       </tr>
+
       <tr>
         <td>img</td>
         <td>Images</td>
       </tr>
     </table>
 
-    <!-- HTML Heirarchy -->
+    <!-- =========================================================
+     EXAMPLE HTML HIERARCHY / SEMANTIC HTML
+     ========================================================= -->
 
     <header>
       <h1>Joe-corp</h1>
+
       <nav>
         <ul>
-          <li><a href="">Home</a></li>
-          <li><a href="">Contact</a></li>
-          <li><a href="">Products</a></li>
-          <li><a href="">FAQ</a></li>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">FAQ</a></li>
         </ul>
       </nav>
     </header>
+
     <main>
-      <section></section>
+      <section>
+        <h2>Welcome to Joe-corp</h2>
+        <p>
+          This is an example of using semantic HTML to organize the content of a
+          webpage.
+        </p>
+      </section>
     </main>
+
+    <footer>
+      <p>&copy; Joe-corp</p>
+    </footer>
   </body>
 </html>
